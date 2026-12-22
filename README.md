@@ -55,7 +55,7 @@ All internal links and asset paths are relative, so the site works at a root dom
 - Set a clearer type scale: 64px hero, 36px section headings, 22px case study subheadings, 18px body copy with 1.55 line-height, 16px on mobile.
 - Added text-wrap balance on headings and pretty wrapping on body copy.
 - Fixed the Working style card layout so all four cards use the same flex column structure and align cleanly.
-- Fixed Work cards so cover images are not cropped and tag rows align along the bottom.
+- Fixed Work cards so all three covers use the same 3:2 frame, titles and descriptions start at the same height, and tag rows align along the bottom.
 - Made the primary action on About the blue `Get in touch` button and made `Read my story` an outline button.
 - Made the Email card the primary blue action on Contact and vertically centered the Contact and 404 content between nav and footer.
 - Made the hero illustration scale down on small screens.
